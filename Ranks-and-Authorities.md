@@ -27,5 +27,3 @@ Domain Authority is a score (on a 100-point scale) developed by Moz that predict
 Use Domain Authority when comparing one site to another or tracking the “strength” of your website over time.
 
 https://moz.com/learn/seo/domain-authority
-
-TBD

@@ -13,7 +13,7 @@ The site with the highest combination of visitors and pageviews is ranked #1 in 
 
 https://support.alexa.com/hc/en-us/articles/200449744-How-are-Alexa-s-traffic-rankings-determined
 
-##Google Page Rank
+##Google Page Rank [DEPRECATED]
 
 Google Page Rank is a link analysis algorithm used by Google that measures how many links point to a website or page, and more importantly the quality or importance of the sites that provide those links.
 

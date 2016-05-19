@@ -14,7 +14,7 @@ The date when the domain name was last updated.
 https://support.google.com/domains/answer/3288171?hl=en
 
 ##Registrar
-A registrar is an organization that acts as an interface between an owner and a registry.
+A registrar is an organization that acts as an interface between a domain owner and a registry.
 
 https://support.google.com/domains/answer/3251189?hl=en
 

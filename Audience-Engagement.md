@@ -9,7 +9,7 @@ Estimated daily unique pageviews per visitor on the site.
 http://blog.alexa.com/full-glossary-web-analytics-terms-know/
 
 ##Average time on site
-Daily time on site. Estimated daily time on site per visitor to the site.
+Daily time spent on a site. Estimated daily time spent on the site per visitor to the site.
 
 http://blog.alexa.com/full-glossary-web-analytics-terms-know/
 

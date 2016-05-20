@@ -1,8 +1,10 @@
 ##Alexa traffic rank
 
-A rough estimate of a site's popularity. Rank is calculated using a combination of average daily visitors to the site and pageviews on the site over the past 3 months. The site with the highest combination of visitors and pageviews is ranked #1.
+Traffic rank is calculated using a combination of average daily visitors to the site and pageviews on the site over the past 3 months. The site with the highest combination of visitors and pageviews is ranked #1.
 
-https://support.alexa.com/hc/en-us/articles/200449744-How-are-Alexa-s-traffic-rankings-determined
+Alexa traffic rank should be used as a rough estimate of a site's popularity.
+
+For more information [see here.](https://support.alexa.com/hc/en-us/articles/200449744-How-are-Alexa-s-traffic-rankings-determined)
 
 ##Alexa traffic rank in country
 A rough estimate of a site's popularity in a specific country.
@@ -11,7 +13,7 @@ Rank by country is calculated using a combination of average daily visitors to t
 
 The site with the highest combination of visitors and pageviews is ranked #1 in that country.
 
-https://support.alexa.com/hc/en-us/articles/200449744-How-are-Alexa-s-traffic-rankings-determined
+For more information [see here.](https://support.alexa.com/hc/en-us/articles/200449744-How-are-Alexa-s-traffic-rankings-determined)
 
 ##Google Page Rank [DEPRECATED]
 
@@ -25,4 +27,4 @@ https://en.wikipedia.org/wiki/PageRank
 
 Domain Authority is an aggregate score (0-100 scale) based on Moz's numerous linking metrics that predicts how well a website will rank on search engines. Domain authority is used to compare sites, or track a site's "strength" over time. 
 
- To find out more, see: https://moz.com/learn/seo/domain-authority
+ To find out more, [see here.](https://moz.com/learn/seo/domain-authority) 

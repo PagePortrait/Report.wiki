@@ -23,6 +23,6 @@ https://en.wikipedia.org/wiki/PageRank
 
 ##Moz Domain Authority
 
-Domain Authority is an aggregate score (0-100 scale) based on Moz's numerous linking metrics that predicts how well a website will rank on search engines. Domain authority is used to compare sites or track a site's "strength" over time. 
+Domain Authority is an aggregate score (0-100 scale) based on Moz's numerous linking metrics that predicts how well a website will rank on search engines. Domain authority is used to compare sites, or track a site's "strength" over time. 
 
  To find out more, see: https://moz.com/learn/seo/domain-authority

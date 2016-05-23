@@ -1,3 +1,5 @@
+PagePortrait gathers information about various web files present on a website. These can be useful for improving search ranking and authority.
+
 ##Robots
 Web site owners use the /robots.txt file to give instructions to web robots, and limit the URLs such robots access.
 

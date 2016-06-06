@@ -8,7 +8,7 @@ URL formatting and structure can make a big difference for search engine optimis
 * It is SEO optimized with breadcrumb style keywords. Search engines look for keywords in URLs; this is a known ranking factor. This layout, going from general to specific, is ideal for enterprise SEO.
 * The URL includes its own anchor text. If this address were pasted into a blog or other web page as a link, that link would possess well-optimized anchor text.
 
-**Dynamic URLs suffer from a number of disadvantages. Often, they look like the following example:** 
+###**Dynamic URLs suffer from a number of disadvantages. Often, they look like the following example:** 
 
 **http://www.example.com/index.php?product=1234&sort=price&print=1**
 

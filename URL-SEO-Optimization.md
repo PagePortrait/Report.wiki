@@ -1,14 +1,20 @@
-**SEO-friendly URL:** **http://store.example.com/topics/subtopic/descriptive-product-name#top**
+URL formatting and structure can make a big difference for search engine optimisation. 
+
+**Here is an example of an SEO-friendly URL:** 
+
+**http://store.example.com/topics/subtopic/descriptive-product-name#top**
 
 * It is easy to read and understand.
-* It is SEO optimized with breadcrumb style keywords. Search engines look for keywords in URLs; it’s a known ranking factor. This layout, going from general to specific, is ideal for enterprise SEO.
+* It is SEO optimized with breadcrumb style keywords. Search engines look for keywords in URLs; this is a known ranking factor. This layout, going from general to specific, is ideal for enterprise SEO.
 * The URL includes its own anchor text. If this address were pasted into a blog or other web page as a link, that link would possess well-optimized anchor text.
 
-**Old Dynamic URL:** **http://www.example.com/index.php?product=1234&sort=price&print=1**
+**The previous dynamic URL might have looked like this:** 
 
-* It tend to be longer and difficult to read because it contain both parameter names plus values.
+**http://www.example.com/index.php?product=1234&sort=price&print=1**
+
+* It is longer and difficult to read because it contain both parameter names plus values.
 * Pairing parameter names with values adds extra words. This may dilute the SEO value derived from keywords within the URLs.
-* This type of address may contain information better transmitted outside of the URL. A user ID, session ID, sort code, print code and many other possible parameters could create duplicate content, security or other issues.
+* This type of address may contain information better transmitted outside of the URL. A user ID, session ID, sort code, print code and many other possible parameters could create duplicate content, security issues, or other problems.
 
 **See the following links to learn more:**
 * https://support.google.com/webmasters/answer/76329?hl=en

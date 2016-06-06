@@ -12,7 +12,7 @@ URL formatting and structure can make a big difference for search engine optimis
 
 **http://www.example.com/index.php?product=1234&sort=price&print=1**
 
-* It is longer and difficult to read because it contain both parameter names plus values.
+* It is longer and more difficult to read because it contains both parameter names plus values.
 * Pairing parameter names with values adds extra words. This may dilute the SEO value derived from keywords within the URLs.
 * This type of address may contain information better transmitted outside of the URL. A user ID, session ID, sort code, print code and many other possible parameters could create duplicate content, security issues, or other problems.
 

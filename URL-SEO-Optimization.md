@@ -1,8 +1,8 @@
 URL formatting and structure can make a big difference for search engine optimisation. 
 
-**Here is an example of an SEO-friendly URL:** 
+### **Here is an example of an SEO-friendly URL:** 
 
-<space> **http://store.example.com/topics/subtopic/descriptive-product-name#top**
+**http://store.example.com/topics/subtopic/descriptive-product-name#top**
 
 * It is easy to read and understand.
 * It is SEO optimized with breadcrumb style keywords. Search engines look for keywords in URLs; this is a known ranking factor. This layout, going from general to specific, is ideal for enterprise SEO.

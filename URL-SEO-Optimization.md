@@ -10,7 +10,7 @@ URL formatting and structure can make a big difference for search engine optimis
 
 **Dynamic URLs suffer from a number of disadvantages. Often, they look like the following example:** 
 
-**http://www.example.com/index.php?product=1234&sort=price&print=1**
+**`http://www.example.com/index.php?product_name=1234&sort=price&print=1`**
 
 * It is longer and more difficult to read because it contains both parameter names plus values.
 * Pairing parameter names with values adds extra words. This may dilute the SEO value derived from keywords within the URLs.

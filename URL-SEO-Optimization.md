@@ -8,7 +8,7 @@
 
 * It tend to be longer and difficult to read because it contain both parameter names plus values.
 * Pairing parameter names with values adds extra words. This may dilute the SEO value derived from keywords within the URLs.
-* This type of address may contain information better transmitted outside of the URL. A user ID, session ID, sort code, print code and many other possible parameters could create duplicate 
+* This type of address may contain information better transmitted outside of the URL. A user ID, session ID, sort code, print code and many other possible parameters could create duplicate content, security or other issues.
 
 **See the following links to learn more:**
 * https://support.google.com/webmasters/answer/76329?hl=en

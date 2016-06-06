@@ -16,6 +16,9 @@ URL formatting and structure can make a big difference for search engine optimis
 * Pairing parameter names with values adds extra words. This may dilute the SEO value derived from keywords within the URLs.
 * This type of address may contain information better transmitted outside of the URL. A user ID, session ID, sort code, print code and many other possible parameters could create duplicate content, security issues, or other problems.
 
+**Search For Underscores, _**
+Underscores, while legal, are problematic for SEO. Search engines see underscores as connectors. To separate words, use dashes, -.
+
 **See the following links to learn more:**
 * https://support.google.com/webmasters/answer/76329?hl=en
 * https://moz.com/blog/seo-cheat-sheet-anatomy-of-a-url

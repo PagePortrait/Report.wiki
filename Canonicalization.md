@@ -1,3 +1,7 @@
+Canonicalization (sometimes standardization or normalization) is a process for converting data that has more than one possible representation into a "standard", "normal", or canonical form. Canonicalization has important implications for SEO (search engine optimization) and web development. 
+
+For more, please see the following links.
+
 **TDB**
 
 URL:

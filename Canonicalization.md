@@ -2,13 +2,12 @@ Canonicalization (sometimes standardization or normalization) is a process for c
 
 For more, please see the following links.
 
-**TDB**
-
-URL:
+Canonical URL:
+- https://support.google.com/webmasters/answer/139066
 - https://moz.com/learn/seo/canonicalization
 - https://en.wikipedia.org/wiki/Canonicalization
 
-IP:
+Canonical IP:
 - https://geekflare.com/redirect-ip-request-to-domain-url-test-and-fix-ip-canonical-issue/
 - http://www.phriskweb.com.au/DIY-SEO/ip-canonicalization
 

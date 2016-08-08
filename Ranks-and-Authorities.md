@@ -21,6 +21,12 @@ Domain Authority is an aggregate score (0-100 scale) based on Moz's numerous lin
 
 To find out more, [see here.](https://moz.com/learn/seo/domain-authority) 
 
+##MozRank
+MozRank - Is a score on a 1 to 10 scale that illustrates a link popularity score. It is used to gauge the importance of any given web page on the Internet.  
+
+To find out more, [see here.](https://moz.com/learn/seo/mozrank) 
+
+
 ##Google PageRank [DEPRECATED]
 
 Google PageRank is a link analysis algorithm used by Google that measures how many links point to a website or page, and more importantly the quality or importance of the sites that provide those links.

@@ -9,7 +9,7 @@ To read more, [see here.](http://www.robotstxt.org/robotstxt.html)
 
 A sitemap is a file which lists the web pages of your site to inform search engines about the organisation and content of your site. Sitemap files are used by web crawlers to more intelligently crawl your site.
 
-Ro read more, [see here.](https://support.google.com/webmasters/answer/156184)
+To read more, [see here.](https://support.google.com/webmasters/answer/156184)
 
 ## Favicon
 A favicon (short for favorite icon), also known as a shortcut icon, website icon, tab icon, URL icon or bookmark icon, is a file containing one or more small icons, most commonly 16×16 pixels, associated with a particular website or web page.
